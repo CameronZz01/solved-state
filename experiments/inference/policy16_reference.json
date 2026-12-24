@@ -1,0 +1,178 @@
+{
+  "b1": {
+    "source_puzzles": 1200,
+    "reached_L16": 495,
+    "eligible_puzzles": 444,
+    "eligible_streams": 830,
+    "warm": {
+      "first_hit_puzzles_steps_1_to_16": [
+        0.0,
+        0.0,
+        10.0,
+        176.5,
+        142.0,
+        48.5,
+        28.0,
+        3.5,
+        5.5,
+        1.5,
+        5.5,
+        0.5,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "never_correct_puzzles": 21.5,
+      "coverage_pct": 95.15765765765765
+    },
+    "cold": {
+      "first_hit_puzzles_steps_1_to_16": [
+        86.0,
+        290.5,
+        34.0,
+        12.0,
+        5.5,
+        3.0,
+        2.0,
+        5.0,
+        0.5,
+        1.0,
+        0.5,
+        0.5,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "never_correct_puzzles": 1.5,
+      "coverage_pct": 99.66216216216216
+    },
+    "tuned_rule": {
+      "minimum_step": 1,
+      "strict_cutoff": 7.71875
+    },
+    "rules": {
+      "Reuse, fixed depth": {
+        "accuracy_pct": 95.15765765765765,
+        "mean_steps": 16.0
+      },
+      "Reuse, score": {
+        "accuracy_pct": 0.0,
+        "mean_steps": 1.0
+      },
+      "Reuse, score + clues": {
+        "accuracy_pct": 93.46846846846847,
+        "mean_steps": 5.370495495495495
+      },
+      "Fresh, fixed depth": {
+        "accuracy_pct": 99.66216216216216,
+        "mean_steps": 16.0
+      },
+      "Fresh, score": {
+        "accuracy_pct": 97.07207207207207,
+        "mean_steps": 2.277027027027027
+      },
+      "Fresh, score + clues": {
+        "accuracy_pct": 97.07207207207207,
+        "mean_steps": 2.277027027027027
+      },
+      "Tuned score rule": {
+        "accuracy_pct": 28.716216216216218,
+        "mean_steps": 2.2286036036036037
+      },
+      "Ideal timing": {
+        "accuracy_pct": 54.391891891891895,
+        "mean_steps": 2.277027027027027
+      }
+    }
+  },
+  "b2": {
+    "source_puzzles": 1200,
+    "reached_L16": 492,
+    "eligible_puzzles": 435,
+    "eligible_streams": 813,
+    "warm": {
+      "first_hit_puzzles_steps_1_to_16": [
+        0.0,
+        0.0,
+        19.0,
+        194.5,
+        116.0,
+        55.0,
+        17.5,
+        6.0,
+        4.0,
+        1.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        1.0
+      ],
+      "never_correct_puzzles": 20.0,
+      "coverage_pct": 95.40229885057471
+    },
+    "cold": {
+      "first_hit_puzzles_steps_1_to_16": [
+        121.0,
+        252.0,
+        40.0,
+        8.5,
+        4.5,
+        2.0,
+        2.5,
+        3.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "never_correct_puzzles": 0.5,
+      "coverage_pct": 99.88505747126437
+    },
+    "tuned_rule": {
+      "minimum_step": 1,
+      "strict_cutoff": 7.59375
+    },
+    "rules": {
+      "Reuse, fixed depth": {
+        "accuracy_pct": 95.40229885057471,
+        "mean_steps": 16.0
+      },
+      "Reuse, score": {
+        "accuracy_pct": 0.0,
+        "mean_steps": 1.0
+      },
+      "Reuse, score + clues": {
+        "accuracy_pct": 94.82758620689656,
+        "mean_steps": 5.145977011494253
+      },
+      "Fresh, fixed depth": {
+        "accuracy_pct": 99.88505747126437,
+        "mean_steps": 16.0
+      },
+      "Fresh, score": {
+        "accuracy_pct": 97.1264367816092,
+        "mean_steps": 2.0310344827586206
+      },
+      "Fresh, score + clues": {
+        "accuracy_pct": 97.1264367816092,
+        "mean_steps": 2.0310344827586206
+      },
+      "Tuned score rule": {
+        "accuracy_pct": 23.103448275862068,
+        "mean_steps": 2.0126436781609196
+      },
+      "Ideal timing": {
+        "accuracy_pct": 51.310344827586206,
+        "mean_steps": 2.0310344827586206
+      }
+    }
+  }
+}

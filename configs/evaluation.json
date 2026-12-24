@@ -1,0 +1,46 @@
+{
+  "sudoku": {
+    "cohorts": {"b1": 1200, "b2": 1200},
+    "batch_size": 64,
+    "edit": "replace one given with a different digit, preserving a unique solution",
+    "source_capture": "first positive score on the original puzzle",
+    "eligible": "source approval within 16 updates and exact original solution at approval",
+    "target_starts": ["retained", "fresh"],
+    "target_history": 32,
+    "approval": "q > 0",
+    "hrm_score": "halt - continue",
+    "first_allowed_check": [1, 16],
+    "fallback_update": 16,
+    "bootstrap_unit": "puzzle",
+    "bootstrap_draws": 4000,
+    "ics_seed_keys": {"b1": 20261208, "b2": 20261214},
+    "eqr_stream_seeds": {"b1": [2026120511, 2026120512], "b2": [2026121411, 2026121412]},
+    "released_eqr_noise": {"main": 0.5, "sensitivity": 0.01},
+    "ics_inference": {
+      "trm": {"dtype": "float32", "streams": 1},
+      "gram": {"dtype": "bfloat16", "streams": 2},
+      "eqr": {"dtype": "bfloat16", "streams": 2, "noise": 0.01},
+      "attractor": {"dtype": "bfloat16", "streams": 2, "deq_min_iter": 8, "deq_max_iter": 8}
+    },
+    "graded_edits": [1, 2, 4, 8, 16],
+    "fixed_target_source_edits": [1, 4, 16]
+  },
+  "maze_hard": {
+    "held_out_layouts": 968,
+    "paired_closures": 967,
+    "batch_size": 32,
+    "source_update": 16,
+    "target_updates": 16,
+    "arms": ["original", "on_route_retained", "on_route_fresh", "off_route_retained", "off_route_fresh"],
+    "bootstrap_draws": 10000
+  },
+  "tree_maze_third_cohort": {
+    "layouts": 2560,
+    "batch_size": 8,
+    "source_correct_at": [30, 31, 32],
+    "source_update": 32,
+    "target_updates": 32,
+    "noise": 0.01,
+    "bootstrap_draws": 10000
+  }
+}

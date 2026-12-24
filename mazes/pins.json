@@ -1,0 +1,40 @@
+{
+  "ics_revision": "6ba4ad161bbba89f79fe1f70616d193c19803be1",
+  "weights_revision": "62720724ef9cad74e22c9a338cd3339a918bfe13",
+  "source": {
+    "ics/checkpoint.py": "2f0cfb4d653571c266139394ae8465dc804f15f6d7a3d968245b87dfbe07e2e3",
+    "ics/trm/layers.py": "3d05aacb24ae3d8583c3d7b1552fe9bd1a0917751e2161412cf7812e359c7940",
+    "ics/trm/model.py": "92b93e103bef7d69c56eebd0ea1744c9f28458130d6e5fbc25f925efc0ba6b72",
+    "ics_baselines/eqr/model.py": "f22c8faea3ce05f8b4e3ceed32200bcb8ff790cb106d0e13bd8e5cff681a979a",
+    "ics/__init__.py": "ddd739e25b1f22f665243bcea9ef5c2bd7445ac7652db05ea71109fad49750dd",
+    "ics/trm/__init__.py": "8fd237f1be4aeba1d2acf477a13bffefdba1f0f245ba03a758566ec6c930178a",
+    "ics_baselines/__init__.py": "f5b305b08e398847e6100b4e22ba4fb9917a147216b2d841bfef69d541fe682a",
+    "ics_baselines/eqr/__init__.py": "e7787eadeda34ca363d455dcd486ee3b05fc7900a0a67ac1ef4b7f71e5b58cc6"
+  },
+  "weights": {
+    "eqr0": {
+      "config.json": "1147f2c21bb2f29a73188e570f8a1b56a57203e8e4df49a9040b989858eabe86",
+      "model.safetensors": "9499b3f9bf5150910fb991dd3442142e4c44e4e6d3c7b3dabd03d88a2eef01fc"
+    },
+    "eqr1": {
+      "config.json": "1147f2c21bb2f29a73188e570f8a1b56a57203e8e4df49a9040b989858eabe86",
+      "model.safetensors": "eebf12af78843df720329fb52da57c4646ebb8e251c486b6b93b0387ad36fdd2"
+    },
+    "eqr2": {
+      "config.json": "1147f2c21bb2f29a73188e570f8a1b56a57203e8e4df49a9040b989858eabe86",
+      "model.safetensors": "26ecd1f8fbb49d94b204ec81928a57e41965424517c6c3fb90d34cd9df8889d9"
+    },
+    "trm0": {
+      "config.json": "f2f91e6ae2d409ef52992bd69339bb47d422375e8c32b0d88d78838705bc36cf",
+      "model.safetensors": "17a66c2fa138020045dcd4123771ad98b0b97f6ebd159162727528e8562e1a93"
+    },
+    "trm1": {
+      "config.json": "f2f91e6ae2d409ef52992bd69339bb47d422375e8c32b0d88d78838705bc36cf",
+      "model.safetensors": "b58def59db32b6708fa6749e5884da49208cc3c4e68ddaf5b1a2094887d48854"
+    },
+    "trm2": {
+      "config.json": "f2f91e6ae2d409ef52992bd69339bb47d422375e8c32b0d88d78838705bc36cf",
+      "model.safetensors": "874dbcc7be2f9391308a1b28787e51964d6a2bd79a0006927d4ab446b792691a"
+    }
+  }
+}

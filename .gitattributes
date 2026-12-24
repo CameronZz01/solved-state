@@ -1,0 +1,5 @@
+*.csv -text whitespace=cr-at-eol
+*.npz binary
+*.pt binary
+*.sh text eol=lf
+*.py text eol=lf

@@ -1,0 +1,4 @@
+torch==2.9.0
+numpy==2.3.5
+pydantic==2.13.4
+colorama==0.4.6

@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "validation": "trusted raw against portable reloaded with weights_only=True; strict official CPU parameter load",
+  "exported_utc": "2026-12-02T16:11:28.754983+00:00",
+  "source_sha256": "454f2117689d2c73beb1c589f7a9ec90ab1d9ed1d00266ef76b0b338cc6767e2",
+  "portable_sha256": "c3ab237e7f2542b86e75123dffee27d5c8eb63561afc4a45eb853304d070a250",
+  "exporter_sha256": "999d7d55a117cfb9f8fce47a9c2a63714083561778e7b5e23c3cca8ffb339e7c",
+  "model_code_sha256": "d6e08e3842f986719dd36ca3822b01457dd73b7a11c82c9b0da9053c8d437c28",
+  "step": 135000,
+  "total_steps": 150000,
+  "training": {
+    "seed": 1710391657,
+    "global_batch_size": 768,
+    "epochs": 150000,
+    "lr": 0.0001,
+    "lr_min_ratio": 1.0,
+    "lr_warmup_steps": 2000,
+    "weight_decay": 1.0,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "puzzle_emb_lr": 0.0001,
+    "puzzle_emb_weight_decay": 1.0,
+    "ema": true,
+    "ema_rate": 0.999,
+    "checkpoint_interval_steps": 5000,
+    "eval_interval_steps": 5000
+  },
+  "arch": {
+    "name": "eqr@EqRModel",
+    "short_name": "EqR",
+    "halt_exploration_prob": 0.1,
+    "halt_max_steps": 16,
+    "H_cycles": 3,
+    "L_cycles": 4,
+    "H_layers": 0,
+    "L_layers": 1,
+    "hidden_size": 128,
+    "num_heads": 8,
+    "expansion": 4,
+    "pos_encodings": "rope",
+    "board_height": null,
+    "board_width": null,
+    "forward_dtype": "bfloat16",
+    "mlp_t": false,
+    "lambda_": 0.95,
+    "noise_scale": 0.01,
+    "H_init_std": 1.0,
+    "L_init_std": 1.0,
+    "puzzle_emb_ndim": 128,
+    "puzzle_emb_len": 16
+  },
+  "ema_mu": 0.999,
+  "tensors": {
+    "model": {
+      "_orig_mod.model.inner.embed_tokens.embedding_weight": {
+        "shape": [
+          6,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "1a9e248df48b315bf52fb188faffe745573294112cbaaa547e8b3fa4ce16a4a0"
+      },
+      "_orig_mod.model.inner.puzzle_emb.weights": {
+        "shape": [
+          1,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "139bca0983e89b2a0708010eb1beb5728d6dffa9279b98a170a9b5f6eaf68799"
+      },
+      "_orig_mod.model.inner.lm_head.weight": {
+        "shape": [
+          6,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "e821fd0846e0afa9d362b3db60286a2acb8e5e5d9e8bdcdc08d9795e6edfcd63"
+      },
+      "_orig_mod.model.inner.q_head.weight": {
+        "shape": [
+          2,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "f38c5b9c189843a7efb0b000d8ff5654a555418ad2b01edb81852397db20c800"
+      },
+      "_orig_mod.model.inner.q_head.bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32",
+        "sha256": "cddf5a0403436d6ee2872d724b7c36735c99938143d2c835d04d1e4165b5f7b0"
+      },
+      "_orig_mod.model.inner.L_level.layers.0.self_attn.qkv_proj.weight": {
+        "shape": [
+          384,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "eec8a78e1822e8c7e4e2296ef58ace848d5f074d59e7e188661474d1ef1e6525"
+      },
+      "_orig_mod.model.inner.L_level.layers.0.self_attn.o_proj.weight": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "93a5d97b484147e1acb69c918273047e579cd396f6a7684a716cf5d2a9557151"
+      },
+      "_orig_mod.model.inner.L_level.layers.0.mlp.gate_up_proj.weight": {
+        "shape": [
+          1024,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "a0d3873aaeada09cc10279fb8127e3d1a5ba168a5559c8695c31a55df46475b6"
+      },
+      "_orig_mod.model.inner.L_level.layers.0.mlp.down_proj.weight": {
+        "shape": [
+          128,
+          512
+        ],
+        "dtype": "torch.float32",
+        "sha256": "6c82f86f8cfe2a588590aa44bdd5052d0eeb916ca41a51744133dfe4374987c2"
+      }
+    },
+    "ema_shadow": {
+      "_orig_mod.model.inner.embed_tokens.embedding_weight": {
+        "shape": [
+          6,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "70df406b05c2f36060bcac81c8ed912242fa0904b00ee9964e9cef738d6029c9"
+      },
+      "_orig_mod.model.inner.lm_head.weight": {
+        "shape": [
+          6,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "d8d49c5f640ed95e5e8019f6f0715dd27464e9b6d5d26ed325b3e20c66cb06e1"
+      },
+      "_orig_mod.model.inner.q_head.weight": {
+        "shape": [
+          2,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "15ed2f34d234155efc8eace204770b6ba2bb90ba96f5c54b8b3441aa9fa742ca"
+      },
+      "_orig_mod.model.inner.q_head.bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32",
+        "sha256": "5ab6e12e5cb6e1e986a3696beeacc16b397e372c354df43ef2a72cf808a6476e"
+      },
+      "_orig_mod.model.inner.L_level.layers.0.self_attn.qkv_proj.weight": {
+        "shape": [
+          384,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "867e8274aca31f3f972edff79a99460c39d896595bf0b7f1708eefc3da5658b9"
+      },
+      "_orig_mod.model.inner.L_level.layers.0.self_attn.o_proj.weight": {
+        "shape": [
+          128,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "e64ea6c389eea107217f52eabfb2fcb75dfb10bbd75b7c6e398cf12adda7bc43"
+      },
+      "_orig_mod.model.inner.L_level.layers.0.mlp.gate_up_proj.weight": {
+        "shape": [
+          1024,
+          128
+        ],
+        "dtype": "torch.float32",
+        "sha256": "e42bd8aba8ddb56223d6aa2f68b397eaf3552733c63b231a266c89676e0957b2"
+      },
+      "_orig_mod.model.inner.L_level.layers.0.mlp.down_proj.weight": {
+        "shape": [
+          128,
+          512
+        ],
+        "dtype": "torch.float32",
+        "sha256": "813a57cafa47cb2cad9d44dc1a6d90ee70c71535995808cb80f211a0c44af9aa"
+      }
+    }
+  },
+  "base_only": [
+    "_orig_mod.model.inner.puzzle_emb.weights"
+  ]
+}
